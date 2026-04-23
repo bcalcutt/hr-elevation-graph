@@ -1,0 +1,4 @@
+race,distance_mi,avg_hr,peak_10min_hr,first_half_rolling_hr,second_half_rolling_hr,second_minus_first_half
+Skyline 50K,31.25,143.5,156.7,146.1,139.9,-6.1
+Montara 50K,30.85,148.7,163.9,155.3,143.2,-12.1
+Broken Arrow 48K,28.95,142.4,158.9,145.5,140.4,-5.1
